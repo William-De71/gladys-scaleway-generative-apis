@@ -1,0 +1,120 @@
+{
+  "config_schema": [
+    {
+      "key": "intro",
+      "type": "section",
+      "options": []
+    },
+    {
+      "key": "billing_info",
+      "type": "section",
+      "options": []
+    },
+    {
+      "key": "api_key",
+      "type": "secret",
+      "options": []
+    },
+    {
+      "key": "project_id",
+      "type": "string",
+      "options": []
+    },
+    {
+      "key": "model",
+      "type": "select",
+      "options": [
+        "mistral-medium-3.5-128b",
+        "qwen3.8-27b",
+        "deepseek-v4.1-flash-1017",
+        "qwen3.5-397b-a17b",
+        "glm-5.3",
+        "qwen3.6-35b-a3b",
+        "gemma-4-26b-a4b-it",
+        "mistral-small-3.2-24b-instruct-2506",
+        "custom"
+      ]
+    },
+    {
+      "key": "fast_model",
+      "type": "select",
+      "options": [
+        "mistral-small-3.2-24b-instruct-2506",
+        "qwen3.6-35b-a3b",
+        "gemma-4-26b-a4b-it",
+        "qwen3.8-27b",
+        "custom"
+      ]
+    },
+    {
+      "key": "custom_model",
+      "type": "string",
+      "options": []
+    },
+    {
+      "key": "reasoning",
+      "type": "select",
+      "options": ["none", "low", "medium", "high"]
+    },
+    {
+      "key": "max_tokens",
+      "type": "number",
+      "options": []
+    }
+  ],
+  "actions": ["test_connection"],
+  "widgets": [
+    {
+      "key": "usage",
+      "settings": []
+    }
+  ],
+  "scene_triggers": [
+    {
+      "key": "error",
+      "fields": [
+        {
+          "key": "kind",
+          "options": [
+            "auth",
+            "rate_limit",
+            "too_large",
+            "model",
+            "unreachable",
+            "timeout",
+            "server"
+          ]
+        }
+      ],
+      "variables": [
+        {
+          "key": "kind",
+          "type": "string"
+        },
+        {
+          "key": "message",
+          "type": "string"
+        },
+        {
+          "key": "use",
+          "type": "string"
+        },
+        {
+          "key": "model",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "key": "recovered",
+      "fields": [],
+      "variables": [
+        {
+          "key": "down_minutes",
+          "type": "number"
+        }
+      ]
+    }
+  ],
+  "scene_actions": []
+}

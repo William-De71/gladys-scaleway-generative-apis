@@ -1,0 +1,574 @@
+{
+  "manifest_version": 1,
+  "type": "ai",
+  "name": "Scaleway Generative APIs",
+  "description": {
+    "en": "Run the Gladys assistant on Scaleway Generative APIs: open models hosted in Paris.",
+    "fr": "L’assistant Gladys sur Scaleway Generative APIs : des modèles ouverts hébergés à Paris.",
+    "de": "Der Gladys-Assistent auf Scaleway Generative APIs: offene Modelle, gehostet in Paris.",
+    "es": "El asistente de Gladys en Scaleway Generative APIs: modelos abiertos alojados en París."
+  },
+  "version": "0.1.0",
+  "docker_image": "ghcr.io/william-de71/gladys-scaleway-generative-apis:0.1.0",
+  "gladys_version": ">=5.3.0",
+  "categories": ["assistants"],
+  "keywords": [
+    "scaleway",
+    "mistral",
+    "qwen",
+    "deepseek",
+    "gemma",
+    "llm",
+    "chatbot",
+    "sovereign",
+    "ia",
+    "ki"
+  ],
+  "cover_image": "https://raw.githubusercontent.com/William-De71/gladys-scaleway-generative-apis/main/cover.jpg",
+  "transports": ["cloud"],
+  "config_schema": [
+    {
+      "key": "intro",
+      "type": "section",
+      "label": {
+        "en": "Getting started",
+        "fr": "Pour commencer",
+        "de": "Erste Schritte",
+        "es": "Primeros pasos"
+      },
+      "description": {
+        "en": "Generative APIs is the AI service of Scaleway: open models (Mistral, Qwen, DeepSeek, Gemma…) served from its data centres in Paris, billed per token. Create an API key in the Scaleway console (Security and Identity, API keys) for a user or an application with the GenerativeApisModelAccess permission set, paste its secret key below, then select this integration in Settings, Artificial Intelligence. Scaleway then sees every chat message, the history, the state of the devices the assistant reads and the chat images; it says it keeps no prompt (zero data retention) and trains no model on them.",
+        "fr": "Generative APIs est le service d’IA de Scaleway : des modèles ouverts (Mistral, Qwen, DeepSeek, Gemma…) servis depuis ses centres de données de Paris, facturés au jeton. Créez une clé d’API dans la console Scaleway (Sécurité et identité, Clés d’API) pour un utilisateur ou une application ayant l’ensemble de permissions GenerativeApisModelAccess, collez sa clé secrète ci-dessous, puis choisissez cette intégration dans Paramètres, Intelligence artificielle. Scaleway voit alors chaque message du chat, l’historique, l’état des appareils que l’assistant lit et les images du chat ; Scaleway indique ne conserver aucune requête (zéro rétention) et n’entraîner aucun modèle avec.",
+        "de": "Generative APIs ist der KI-Dienst von Scaleway: offene Modelle (Mistral, Qwen, DeepSeek, Gemma …) aus seinen Rechenzentren in Paris, pro Token abgerechnet. Erstelle in der Scaleway-Konsole (Security and Identity, API keys) einen API-Schlüssel für einen Benutzer oder eine Anwendung mit dem Berechtigungsset GenerativeApisModelAccess, füge seinen Secret Key unten ein und wähle dann diese Integration unter Einstellungen, Künstliche Intelligenz. Scaleway sieht dann jede Chat-Nachricht, den Verlauf, den Zustand der Geräte, die der Assistent liest, und die Chat-Bilder; Scaleway gibt an, keine Anfragen zu speichern (Zero Data Retention) und kein Modell damit zu trainieren.",
+        "es": "Generative APIs es el servicio de IA de Scaleway: modelos abiertos (Mistral, Qwen, DeepSeek, Gemma…) servidos desde sus centros de datos de París, facturados por token. Cree una clave de API en la consola de Scaleway (Security and Identity, API keys) para un usuario o una aplicación con el conjunto de permisos GenerativeApisModelAccess, pegue su clave secreta abajo y luego elija esta integración en Ajustes, Inteligencia artificial. Scaleway verá entonces cada mensaje del chat, el historial, el estado de los dispositivos que lee el asistente y las imágenes del chat; Scaleway afirma no conservar ninguna solicitud (retención cero) ni entrenar ningún modelo con ellas."
+      }
+    },
+    {
+      "key": "billing_info",
+      "type": "section",
+      "label": {
+        "en": "Price and limits",
+        "fr": "Prix et limites",
+        "de": "Preis und Limits",
+        "es": "Precio y límites"
+      },
+      "description": {
+        "en": "The first million tokens are free, then you pay per token, in euros before tax: about €1.50 per million tokens read and €7.50 per million written with Mistral Medium 3.5, a few cents a day for a household. The widget estimates the cost from the public prices of Scaleway, without the free tier; the Scaleway bill stays the reference. Limits: tokens and requests per minute of the organization (higher once a payment method is added and the identity verified), and optional limits and budgets you set per project in the console.",
+        "fr": "Le premier million de jetons est offert, ensuite vous payez au jeton, en euros HT : environ 1,50 € par million de jetons lus et 7,50 € par million écrits avec Mistral Medium 3.5, quelques centimes par jour pour un foyer. Le widget estime le coût d’après les prix publics de Scaleway, sans la part gratuite ; la facture Scaleway reste la référence. Limites : jetons et requêtes par minute de l’organisation (plus hautes une fois un moyen de paiement ajouté et l’identité vérifiée), et les limites et budgets facultatifs que vous fixez par projet dans la console.",
+        "de": "Die erste Million Tokens ist kostenlos, danach zahlst du pro Token, in Euro netto: etwa 1,50 € pro Million gelesener und 7,50 € pro Million geschriebener Tokens mit Mistral Medium 3.5, ein paar Cent am Tag für einen Haushalt. Das Widget schätzt die Kosten anhand der öffentlichen Preise von Scaleway, ohne das Freikontingent; maßgeblich bleibt die Scaleway-Rechnung. Limits: Tokens und Anfragen pro Minute der Organisation (höher, sobald eine Zahlungsmethode hinterlegt und die Identität bestätigt ist), und optionale Limits und Budgets, die du pro Projekt in der Konsole festlegst.",
+        "es": "El primer millón de tokens es gratuito; después se paga por token, en euros sin impuestos: unos 1,50 € por millón de tokens leídos y 7,50 € por millón escritos con Mistral Medium 3.5, unos céntimos al día para un hogar. El widget estima el coste con los precios públicos de Scaleway, sin la parte gratuita; la factura de Scaleway sigue siendo la referencia. Límites: tokens y solicitudes por minuto de la organización (más altos una vez añadido un método de pago y verificada la identidad), y los límites y presupuestos opcionales que fije por proyecto en la consola."
+      }
+    },
+    {
+      "key": "api_key",
+      "type": "secret",
+      "required": true,
+      "label": {
+        "en": "Secret key",
+        "fr": "Clé secrète",
+        "de": "Secret Key",
+        "es": "Clave secreta"
+      },
+      "description": {
+        "en": "The secret key of the API key (a UUID), shown only once when the key is created. It stays in Gladys and is never shown again nor logged. Give the key an expiry date if you like: the status says when it is refused.",
+        "fr": "La clé secrète de la clé d’API (un UUID), affichée une seule fois à sa création. Elle reste dans Gladys, n’est plus jamais affichée ni journalisée. Donnez une date d’expiration à la clé si vous voulez : l’état indique quand elle est refusée.",
+        "de": "Der Secret Key des API-Schlüssels (eine UUID), nur einmal bei der Erstellung angezeigt. Er bleibt in Gladys und wird nie wieder angezeigt oder protokolliert. Gib dem Schlüssel ein Ablaufdatum, wenn du willst: Der Status zeigt, wenn er abgelehnt wird.",
+        "es": "La clave secreta de la clave de API (un UUID), que se muestra una sola vez al crearla. Se queda en Gladys y nunca se vuelve a mostrar ni se registra. Póngale una fecha de caducidad a la clave si lo desea: el estado indica cuándo se rechaza."
+      }
+    },
+    {
+      "key": "project_id",
+      "type": "string",
+      "required": false,
+      "placeholder": {
+        "en": "11111111-2222-3333-4444-555555555555",
+        "fr": "11111111-2222-3333-4444-555555555555",
+        "de": "11111111-2222-3333-4444-555555555555",
+        "es": "11111111-2222-3333-4444-555555555555"
+      },
+      "label": {
+        "en": "Project ID (optional)",
+        "fr": "ID du projet (facultatif)",
+        "de": "Project ID (optional)",
+        "es": "ID del proyecto (opcional)"
+      },
+      "description": {
+        "en": "Leave empty to use the default project of the organization. To send the requests and the bill to another project (Project settings in the console), paste its ID: the rate limits and user budgets of that project then apply.",
+        "fr": "Laissez vide pour utiliser le projet par défaut de l’organisation. Pour envoyer les requêtes et la facture vers un autre projet (Paramètres du projet dans la console), collez son ID : les limites et budgets de ce projet s’appliquent alors.",
+        "de": "Leer lassen für das Standardprojekt der Organisation. Um Anfragen und Rechnung einem anderen Projekt zuzuordnen (Project settings in der Konsole), füge seine ID ein: Dann gelten die Limits und Budgets dieses Projekts.",
+        "es": "Déjelo vacío para usar el proyecto predeterminado de la organización. Para enviar las solicitudes y la factura a otro proyecto (Project settings en la consola), pegue su ID: se aplicarán entonces los límites y presupuestos de ese proyecto."
+      }
+    },
+    {
+      "key": "model",
+      "type": "select",
+      "required": true,
+      "default": "mistral-medium-3.5-128b",
+      "label": {
+        "en": "Chat model",
+        "fr": "Modèle du chat",
+        "de": "Chat-Modell",
+        "es": "Modelo del chat"
+      },
+      "description": {
+        "en": "Answers the chat, creates the scenes and writes the weekly digest. Mistral Medium 3.5 is French, multilingual and reads the images of the chat; Qwen 3.8 27B and DeepSeek V4.1 Flash cost less; GLM 5.3 does not read images.",
+        "fr": "Répond au chat, crée les scènes et rédige le résumé hebdomadaire. Mistral Medium 3.5 est français, multilingue et lit les images du chat ; Qwen 3.8 27B et DeepSeek V4.1 Flash coûtent moins cher ; GLM 5.3 ne lit pas les images.",
+        "de": "Beantwortet den Chat, erstellt die Szenen und schreibt den Wochenrückblick. Mistral Medium 3.5 ist französisch, mehrsprachig und liest die Bilder des Chats; Qwen 3.8 27B und DeepSeek V4.1 Flash sind günstiger; GLM 5.3 liest keine Bilder.",
+        "es": "Responde al chat, crea las escenas y redacta el resumen semanal. Mistral Medium 3.5 es francés, multilingüe y lee las imágenes del chat; Qwen 3.8 27B y DeepSeek V4.1 Flash cuestan menos; GLM 5.3 no lee imágenes."
+      },
+      "options": [
+        {
+          "value": "mistral-medium-3.5-128b",
+          "label": {
+            "en": "Mistral Medium 3.5 (recommended)",
+            "fr": "Mistral Medium 3.5 (recommandé)",
+            "de": "Mistral Medium 3.5 (empfohlen)",
+            "es": "Mistral Medium 3.5 (recomendado)"
+          }
+        },
+        {
+          "value": "qwen3.8-27b",
+          "label": {
+            "en": "Qwen 3.8 27B",
+            "fr": "Qwen 3.8 27B",
+            "de": "Qwen 3.8 27B",
+            "es": "Qwen 3.8 27B"
+          }
+        },
+        {
+          "value": "deepseek-v4.1-flash-1017",
+          "label": {
+            "en": "DeepSeek V4.1 Flash",
+            "fr": "DeepSeek V4.1 Flash",
+            "de": "DeepSeek V4.1 Flash",
+            "es": "DeepSeek V4.1 Flash"
+          }
+        },
+        {
+          "value": "qwen3.5-397b-a17b",
+          "label": {
+            "en": "Qwen 3.5 397B",
+            "fr": "Qwen 3.5 397B",
+            "de": "Qwen 3.5 397B",
+            "es": "Qwen 3.5 397B"
+          }
+        },
+        {
+          "value": "glm-5.3",
+          "label": {
+            "en": "GLM 5.3 (no images)",
+            "fr": "GLM 5.3 (sans images)",
+            "de": "GLM 5.3 (ohne Bilder)",
+            "es": "GLM 5.3 (sin imágenes)"
+          }
+        },
+        {
+          "value": "qwen3.6-35b-a3b",
+          "label": {
+            "en": "Qwen 3.6 35B",
+            "fr": "Qwen 3.6 35B",
+            "de": "Qwen 3.6 35B",
+            "es": "Qwen 3.6 35B"
+          }
+        },
+        {
+          "value": "gemma-4-26b-a4b-it",
+          "label": {
+            "en": "Gemma 4 26B",
+            "fr": "Gemma 4 26B",
+            "de": "Gemma 4 26B",
+            "es": "Gemma 4 26B"
+          }
+        },
+        {
+          "value": "mistral-small-3.2-24b-instruct-2506",
+          "label": {
+            "en": "Mistral Small 3.2",
+            "fr": "Mistral Small 3.2",
+            "de": "Mistral Small 3.2",
+            "es": "Mistral Small 3.2"
+          }
+        },
+        {
+          "value": "custom",
+          "label": {
+            "en": "Other model (id below)",
+            "fr": "Autre modèle (identifiant ci-dessous)",
+            "de": "Anderes Modell (ID unten)",
+            "es": "Otro modelo (identificador abajo)"
+          }
+        }
+      ]
+    },
+    {
+      "key": "fast_model",
+      "type": "select",
+      "required": true,
+      "default": "mistral-small-3.2-24b-instruct-2506",
+      "label": {
+        "en": "Router model",
+        "fr": "Modèle du routeur",
+        "de": "Router-Modell",
+        "es": "Modelo del enrutador"
+      },
+      "description": {
+        "en": "Sorts every chat message before the answer, and must reply within 20 seconds: Mistral Small 3.2 does not reason and answers fast. The others get reasoning turned off here.",
+        "fr": "Trie chaque message du chat avant la réponse, et doit répondre en moins de 20 secondes : Mistral Small 3.2 ne réfléchit pas et répond vite. Les autres reçoivent ici la réflexion désactivée.",
+        "de": "Sortiert jede Chat-Nachricht vor der Antwort und muss innerhalb von 20 Sekunden antworten: Mistral Small 3.2 denkt nicht nach und antwortet schnell. Bei den anderen wird das Nachdenken hier abgeschaltet.",
+        "es": "Clasifica cada mensaje del chat antes de la respuesta y debe contestar en menos de 20 segundos: Mistral Small 3.2 no razona y responde rápido. A los demás se les desactiva aquí el razonamiento."
+      },
+      "options": [
+        {
+          "value": "mistral-small-3.2-24b-instruct-2506",
+          "label": {
+            "en": "Mistral Small 3.2 (recommended)",
+            "fr": "Mistral Small 3.2 (recommandé)",
+            "de": "Mistral Small 3.2 (empfohlen)",
+            "es": "Mistral Small 3.2 (recomendado)"
+          }
+        },
+        {
+          "value": "qwen3.6-35b-a3b",
+          "label": {
+            "en": "Qwen 3.6 35B",
+            "fr": "Qwen 3.6 35B",
+            "de": "Qwen 3.6 35B",
+            "es": "Qwen 3.6 35B"
+          }
+        },
+        {
+          "value": "gemma-4-26b-a4b-it",
+          "label": {
+            "en": "Gemma 4 26B",
+            "fr": "Gemma 4 26B",
+            "de": "Gemma 4 26B",
+            "es": "Gemma 4 26B"
+          }
+        },
+        {
+          "value": "qwen3.8-27b",
+          "label": {
+            "en": "Qwen 3.8 27B",
+            "fr": "Qwen 3.8 27B",
+            "de": "Qwen 3.8 27B",
+            "es": "Qwen 3.8 27B"
+          }
+        },
+        {
+          "value": "custom",
+          "label": {
+            "en": "Other model (id below)",
+            "fr": "Autre modèle (identifiant ci-dessous)",
+            "de": "Anderes Modell (ID unten)",
+            "es": "Otro modelo (identificador abajo)"
+          }
+        }
+      ]
+    },
+    {
+      "key": "custom_model",
+      "type": "string",
+      "required": false,
+      "placeholder": {
+        "en": "qwen3-235b-a22b-instruct-2507",
+        "fr": "qwen3-235b-a22b-instruct-2507",
+        "de": "qwen3-235b-a22b-instruct-2507",
+        "es": "qwen3-235b-a22b-instruct-2507"
+      },
+      "label": {
+        "en": "Other model id",
+        "fr": "Identifiant de l’autre modèle",
+        "de": "ID des anderen Modells",
+        "es": "Identificador del otro modelo"
+      },
+      "description": {
+        "en": "Only for “Other model”: the exact id of a chat model of Generative APIs - Serverless (supported models page of the docs), such as a newer model. It must support function calling.",
+        "fr": "Seulement pour « Autre modèle » : l’identifiant exact d’un modèle de discussion de Generative APIs - Serverless (page des modèles pris en charge de la documentation), par exemple un modèle plus récent. Il doit savoir appeler des outils (function calling).",
+        "de": "Nur für „Anderes Modell“: die genaue ID eines Chat-Modells von Generative APIs - Serverless (Seite der unterstützten Modelle in der Dokumentation), etwa ein neueres Modell. Es muss Function Calling beherrschen.",
+        "es": "Solo para «Otro modelo»: el identificador exacto de un modelo de chat de Generative APIs - Serverless (página de modelos compatibles de la documentación), por ejemplo un modelo más reciente. Debe admitir llamadas a funciones."
+      }
+    },
+    {
+      "key": "reasoning",
+      "type": "select",
+      "required": true,
+      "default": "low",
+      "label": {
+        "en": "Reasoning of the chat model",
+        "fr": "Réflexion du modèle du chat",
+        "de": "Nachdenken des Chat-Modells",
+        "es": "Razonamiento del modelo del chat"
+      },
+      "description": {
+        "en": "Most models reason by default at Scaleway: more reasoning gives better scenes but slower answers that use more tokens. Each model gets the closest level it accepts (Mistral Medium 3.5 has only Off and High, so Low gives Off); Mistral Small 3.2 never reasons.",
+        "fr": "La plupart des modèles réfléchissent par défaut chez Scaleway : plus de réflexion donne de meilleures scènes mais des réponses plus lentes qui consomment plus de jetons. Chaque modèle reçoit le niveau le plus proche qu’il accepte (Mistral Medium 3.5 n’a que Désactivée et Élevée, Faible donne donc Désactivée) ; Mistral Small 3.2 ne réfléchit jamais.",
+        "de": "Die meisten Modelle denken bei Scaleway standardmäßig nach: Mehr Nachdenken ergibt bessere Szenen, aber langsamere Antworten mit mehr Tokens. Jedes Modell erhält die nächstgelegene Stufe, die es kennt (Mistral Medium 3.5 kennt nur Aus und Hoch, Niedrig ergibt also Aus); Mistral Small 3.2 denkt nie nach.",
+        "es": "La mayoría de los modelos razonan por defecto en Scaleway: más razonamiento da mejores escenas pero respuestas más lentas que consumen más tokens. Cada modelo recibe el nivel más cercano que admite (Mistral Medium 3.5 solo tiene Desactivado y Alto, así que Bajo da Desactivado); Mistral Small 3.2 nunca razona."
+      },
+      "options": [
+        {
+          "value": "none",
+          "label": {
+            "en": "Off",
+            "fr": "Désactivée",
+            "de": "Aus",
+            "es": "Desactivado"
+          }
+        },
+        {
+          "value": "low",
+          "label": {
+            "en": "Low (recommended)",
+            "fr": "Faible (recommandé)",
+            "de": "Niedrig (empfohlen)",
+            "es": "Bajo (recomendado)"
+          }
+        },
+        {
+          "value": "medium",
+          "label": {
+            "en": "Medium",
+            "fr": "Moyenne",
+            "de": "Mittel",
+            "es": "Medio"
+          }
+        },
+        {
+          "value": "high",
+          "label": {
+            "en": "High",
+            "fr": "Élevée",
+            "de": "Hoch",
+            "es": "Alto"
+          }
+        }
+      ]
+    },
+    {
+      "key": "max_tokens",
+      "type": "number",
+      "required": false,
+      "default": 8192,
+      "min": 1024,
+      "max": 32000,
+      "label": {
+        "en": "Maximum answer length (tokens)",
+        "fr": "Longueur maximale d’une réponse (jetons)",
+        "de": "Maximale Antwortlänge (Tokens)",
+        "es": "Longitud máxima de una respuesta (tokens)"
+      },
+      "description": {
+        "en": "A ceiling for one answer, reasoning included, bounded by each model (16k to 32k): only the tokens written are billed. Raise it if the logs say an answer hit max_tokens.",
+        "fr": "Un plafond pour une réponse, réflexion comprise, borné par chaque modèle (16k à 32k) : seuls les jetons écrits sont facturés. Augmentez-le si les journaux indiquent qu’une réponse a atteint max_tokens.",
+        "de": "Eine Obergrenze für eine Antwort, Nachdenken inbegriffen, begrenzt durch jedes Modell (16k bis 32k): Nur die geschriebenen Tokens werden berechnet. Erhöhe sie, wenn die Protokolle melden, dass eine Antwort max_tokens erreicht hat.",
+        "es": "Un límite para una respuesta, razonamiento incluido, acotado por cada modelo (de 16k a 32k): solo se facturan los tokens escritos. Auméntelo si los registros indican que una respuesta alcanzó max_tokens."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "key": "test_connection",
+      "timeout_seconds": 60,
+      "label": {
+        "en": "Test the connection",
+        "fr": "Tester la connexion",
+        "de": "Verbindung testen",
+        "es": "Probar la conexión"
+      },
+      "description": {
+        "en": "Asks each chosen model for a one-word answer and shows its time and the requests left this minute.",
+        "fr": "Demande une réponse d’un mot à chaque modèle choisi et affiche son temps et les requêtes restantes pour la minute.",
+        "de": "Bittet jedes gewählte Modell um eine Antwort aus einem Wort und zeigt seine Zeit und die in dieser Minute verbleibenden Anfragen an.",
+        "es": "Pide una respuesta de una palabra a cada modelo elegido y muestra su tiempo y las solicitudes que quedan en este minuto."
+      }
+    }
+  ],
+  "widgets": [
+    {
+      "key": "usage",
+      "icon": "cpu",
+      "label": {
+        "en": "Scaleway AI usage",
+        "fr": "Conso IA Scaleway",
+        "de": "Scaleway-KI-Nutzung",
+        "es": "Consumo IA Scaleway"
+      },
+      "description": {
+        "en": "Requests, tokens and estimated cost of the assistant per day and month, last error.",
+        "fr": "Requêtes, jetons et coût estimé de l’assistant par jour et par mois, dernière erreur.",
+        "de": "Anfragen, Tokens und geschätzte Kosten des Assistenten pro Tag und Monat, letzter Fehler.",
+        "es": "Solicitudes, tokens y coste estimado del asistente por día y mes, último error."
+      }
+    }
+  ],
+  "scene_triggers": [
+    {
+      "key": "error",
+      "label": {
+        "en": "Scaleway: the assistant fails",
+        "fr": "Scaleway : l’assistant est en erreur",
+        "de": "Scaleway: Der Assistent hat einen Fehler",
+        "es": "Scaleway: el asistente falla"
+      },
+      "description": {
+        "en": "Generative APIs stopped answering: key refused, rate limit, request too large, model unavailable, API unreachable. Once per failure, not for every message.",
+        "fr": "Generative APIs ne répond plus : clé refusée, limite de requêtes, requête trop grosse, modèle indisponible, API injoignable. Une fois par panne, pas à chaque message.",
+        "de": "Generative APIs antwortet nicht mehr: Schlüssel abgelehnt, Anfragelimit, Anfrage zu groß, Modell nicht verfügbar, API nicht erreichbar. Einmal pro Ausfall, nicht bei jeder Nachricht.",
+        "es": "Generative APIs dejó de responder: clave rechazada, límite de solicitudes, solicitud demasiado grande, modelo no disponible, API inaccesible. Una vez por fallo, no en cada mensaje."
+      },
+      "fields": [
+        {
+          "key": "kind",
+          "type": "select",
+          "required": false,
+          "label": {
+            "en": "Only for",
+            "fr": "Seulement pour",
+            "de": "Nur bei",
+            "es": "Solo para"
+          },
+          "description": {
+            "en": "Leave empty for any failure.",
+            "fr": "Laissez vide pour toute panne.",
+            "de": "Leer lassen für jeden Ausfall.",
+            "es": "Déjelo vacío para cualquier fallo."
+          },
+          "options": [
+            {
+              "value": "auth",
+              "label": {
+                "en": "Key refused",
+                "fr": "Clé refusée",
+                "de": "Schlüssel abgelehnt",
+                "es": "Clave rechazada"
+              }
+            },
+            {
+              "value": "rate_limit",
+              "label": {
+                "en": "Rate limit",
+                "fr": "Limite de requêtes",
+                "de": "Anfragelimit",
+                "es": "Límite de solicitudes"
+              }
+            },
+            {
+              "value": "too_large",
+              "label": {
+                "en": "Request too large",
+                "fr": "Requête trop grosse",
+                "de": "Anfrage zu groß",
+                "es": "Solicitud demasiado grande"
+              }
+            },
+            {
+              "value": "model",
+              "label": {
+                "en": "Model unavailable",
+                "fr": "Modèle indisponible",
+                "de": "Modell nicht verfügbar",
+                "es": "Modelo no disponible"
+              }
+            },
+            {
+              "value": "unreachable",
+              "label": {
+                "en": "API unreachable",
+                "fr": "API injoignable",
+                "de": "API nicht erreichbar",
+                "es": "API inaccesible"
+              }
+            },
+            {
+              "value": "timeout",
+              "label": {
+                "en": "Too slow",
+                "fr": "Trop lent",
+                "de": "Zu langsam",
+                "es": "Demasiado lento"
+              }
+            },
+            {
+              "value": "server",
+              "label": {
+                "en": "Scaleway error",
+                "fr": "Erreur de Scaleway",
+                "de": "Scaleway-Fehler",
+                "es": "Error de Scaleway"
+              }
+            }
+          ]
+        }
+      ],
+      "variables": [
+        {
+          "key": "kind",
+          "type": "string",
+          "label": {
+            "en": "Kind of failure",
+            "fr": "Type de panne",
+            "de": "Art des Ausfalls",
+            "es": "Tipo de fallo"
+          }
+        },
+        {
+          "key": "message",
+          "type": "string",
+          "label": {
+            "en": "Error message",
+            "fr": "Message d’erreur",
+            "de": "Fehlermeldung",
+            "es": "Mensaje de error"
+          }
+        },
+        {
+          "key": "use",
+          "type": "string",
+          "label": {
+            "en": "Request (chat, router, digest)",
+            "fr": "Requête (chat, router, digest)",
+            "de": "Anfrage (chat, router, digest)",
+            "es": "Solicitud (chat, router, digest)"
+          }
+        },
+        {
+          "key": "model",
+          "type": "string",
+          "label": {
+            "en": "Model",
+            "fr": "Modèle",
+            "de": "Modell",
+            "es": "Modelo"
+          }
+        }
+      ]
+    },
+    {
+      "key": "recovered",
+      "label": {
+        "en": "Scaleway: the assistant answers again",
+        "fr": "Scaleway : l’assistant répond de nouveau",
+        "de": "Scaleway: Der Assistent antwortet wieder",
+        "es": "Scaleway: el asistente vuelve a responder"
+      },
+      "description": {
+        "en": "The first answer after a failure.",
+        "fr": "La première réponse après une panne.",
+        "de": "Die erste Antwort nach einem Ausfall.",
+        "es": "La primera respuesta tras un fallo."
+      },
+      "variables": [
+        {
+          "key": "down_minutes",
+          "type": "number",
+          "label": {
+            "en": "Minutes of failure",
+            "fr": "Minutes de panne",
+            "de": "Minuten des Ausfalls",
+            "es": "Minutos de fallo"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1501 @@
+{
+  "products": [
+    {
+      "sku": "/ai/generative_apis/consumption/glm_5_3_input/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "glm-5.3",
+      "variant": "glm-5.3 - input token - realtime - fr-par",
+      "description": "glm-5.3 - input token - realtime - fr-par (0.0018€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 1800000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": true,
+          "supported_apis": ["/v1/chat/completions"],
+          "consumption_mode": "realtime",
+          "provider_name": "Zai",
+          "tasks": ["chat", "code"],
+          "token_type": "input_token",
+          "supported_reasoning_values": ["none", "low", "high", "max"],
+          "default_reasoning_value": "max"
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 0
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "preview",
+      "badges": []
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/glm_5_3_input_batch/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "glm-5.3",
+      "variant": "glm-5.3 - input token - batch - fr-par",
+      "description": "glm-5.3 - input token - batch - fr-par (0.0009€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 900000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": true,
+          "supported_apis": ["/v1/chat/completions"],
+          "consumption_mode": "batch",
+          "provider_name": "Zai",
+          "tasks": ["chat", "code"],
+          "token_type": "input_token",
+          "supported_reasoning_values": ["none", "low", "high", "max"],
+          "default_reasoning_value": "max"
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 0
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "preview",
+      "badges": []
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/glm_5_3_output/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "glm-5.3",
+      "variant": "glm-5.3 - output token - realtime - fr-par",
+      "description": "glm-5.3 - output token - realtime - fr-par (0.0055€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 5500000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": true,
+          "supported_apis": ["/v1/chat/completions"],
+          "consumption_mode": "realtime",
+          "provider_name": "Zai",
+          "tasks": ["chat", "code"],
+          "token_type": "output_token",
+          "supported_reasoning_values": ["none", "low", "high", "max"],
+          "default_reasoning_value": "max"
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 0
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "preview",
+      "badges": []
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/glm_5_3_output_batch/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "glm-5.3",
+      "variant": "glm-5.3 - output token - batch - fr-par",
+      "description": "glm-5.3 - output token - batch - fr-par (0.00275€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 2750000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": true,
+          "supported_apis": ["/v1/chat/completions"],
+          "consumption_mode": "batch",
+          "provider_name": "Zai",
+          "tasks": ["chat", "code"],
+          "token_type": "output_token",
+          "supported_reasoning_values": ["none", "low", "high", "max"],
+          "default_reasoning_value": "max"
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 0
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "preview",
+      "badges": []
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/deepseek_v4_1_flash_input/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "deepseek-v4.1-flash-1017",
+      "variant": "deepseek-v4.1-flash-1017 - input token - realtime - fr-par",
+      "description": "deepseek-v4.1-flash-1017 - input token - realtime - fr-par (0.0006€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 600000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": true,
+          "supported_apis": ["/v1/chat/completions"],
+          "consumption_mode": "realtime",
+          "provider_name": "Deepseek",
+          "tasks": ["chat", "code", "vision"],
+          "token_type": "input_token",
+          "supported_reasoning_values": ["none", "low", "high", "max"],
+          "default_reasoning_value": "high"
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 1.0684347e-6,
+        "m3_water_usage": 8.3752333e-10
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "preview",
+      "badges": []
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/deepseek_v4_1_flash_input_batch/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "deepseek-v4.1-flash-1017",
+      "variant": "deepseek-v4.1-flash-1017 - input token - batch - fr-par",
+      "description": "deepseek-v4.1-flash-1017 - input token - batch - fr-par (0.0003€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 300000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": true,
+          "supported_apis": ["/v1/chat/completions"],
+          "consumption_mode": "batch",
+          "provider_name": "Deepseek",
+          "tasks": ["chat", "code", "vision"],
+          "token_type": "input_token",
+          "supported_reasoning_values": ["none", "low", "high", "max"],
+          "default_reasoning_value": "high"
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 1.0522651e-6,
+        "m3_water_usage": 8.2464663e-10
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "preview",
+      "badges": []
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/deepseek_v4_1_flash_input_cached/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "deepseek-v4.1-flash-1017",
+      "variant": "deepseek-v4.1-flash-1017 - input cached token - realtime - fr-par",
+      "description": "deepseek-v4.1-flash-1017 - input cached token - realtime - fr-par (0.00012€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 120000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": true,
+          "supported_apis": ["/v1/chat/completions"],
+          "consumption_mode": "realtime",
+          "provider_name": "Deepseek",
+          "tasks": ["chat", "code", "vision"],
+          "token_type": "input_cached_token",
+          "supported_reasoning_values": ["none", "low", "high", "max"],
+          "default_reasoning_value": "high"
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 0
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "preview",
+      "badges": []
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/deepseek_v4_1_flash_input_cached_batch/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "deepseek-v4.1-flash-1017",
+      "variant": "deepseek-v4.1-flash-1017 - input cached token - batch - fr-par",
+      "description": "deepseek-v4.1-flash-1017 - input cached token - batch - fr-par (0.00006€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 60000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": true,
+          "supported_apis": ["/v1/chat/completions"],
+          "consumption_mode": "batch",
+          "provider_name": "Deepseek",
+          "tasks": ["chat", "code", "vision"],
+          "token_type": "input_cached_token",
+          "supported_reasoning_values": ["none", "low", "high", "max"],
+          "default_reasoning_value": "high"
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 0
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "preview",
+      "badges": []
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/deepseek_v4_1_flash_output/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "deepseek-v4.1-flash-1017",
+      "variant": "deepseek-v4.1-flash-1017 - output token - realtime - fr-par",
+      "description": "deepseek-v4.1-flash-1017 - output token - realtime - fr-par (0.0018€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 1800000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": true,
+          "supported_apis": ["/v1/chat/completions"],
+          "consumption_mode": "realtime",
+          "provider_name": "Deepseek",
+          "tasks": ["chat", "code", "vision"],
+          "token_type": "output_token",
+          "supported_reasoning_values": ["none", "low", "high", "max"],
+          "default_reasoning_value": "high"
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 1.7291414e-6,
+        "m3_water_usage": 2.1793598e-9
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "preview",
+      "badges": []
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/deepseek_v4_1_flash_output_batch/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "deepseek-v4.1-flash-1017",
+      "variant": "deepseek-v4.1-flash-1017 - output token - batch - fr-par",
+      "description": "deepseek-v4.1-flash-1017 - output token - batch - fr-par (0.0009€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 900000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": true,
+          "supported_apis": ["/v1/chat/completions"],
+          "consumption_mode": "batch",
+          "provider_name": "Deepseek",
+          "tasks": ["chat", "code", "vision"],
+          "token_type": "output_token",
+          "supported_reasoning_values": ["none", "low", "high", "max"],
+          "default_reasoning_value": "high"
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 1.567446e-6,
+        "m3_water_usage": 2.0505928e-9
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "preview",
+      "badges": []
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/qwen3_8_27b_input/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "qwen3.8-27b",
+      "variant": "qwen3.8-27b - input token - realtime - fr-par",
+      "description": "qwen3.8-27b - input token - realtime - fr-par (0.0006€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 600000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": true,
+          "supported_apis": ["/v1/chat/completions"],
+          "consumption_mode": "realtime",
+          "provider_name": "Qwen",
+          "tasks": ["chat", "code", "vision"],
+          "token_type": "input_token",
+          "supported_reasoning_values": ["none", "low", "medium", "xhigh"],
+          "default_reasoning_value": "xhigh"
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 0
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "preview",
+      "badges": []
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/qwen3_8_27b_input_batch/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "qwen3.8-27b",
+      "variant": "qwen3.8-27b - input token - batch - fr-par",
+      "description": "qwen3.8-27b - input token - batch - fr-par (0.0003€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 300000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": true,
+          "supported_apis": ["/v1/chat/completions"],
+          "consumption_mode": "batch",
+          "provider_name": "Qwen",
+          "tasks": ["chat", "code", "vision"],
+          "token_type": "input_token",
+          "supported_reasoning_values": ["none", "low", "medium", "xhigh"],
+          "default_reasoning_value": "xhigh"
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 0
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "preview",
+      "badges": []
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/qwen3_8_27b_input_cached/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "qwen3.8-27b",
+      "variant": "qwen3.8-27b - input cached token - realtime - fr-par",
+      "description": "qwen3.8-27b - input cached token - realtime - fr-par (0.00012€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 120000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": true,
+          "supported_apis": ["/v1/chat/completions"],
+          "consumption_mode": "realtime",
+          "provider_name": "Qwen",
+          "tasks": ["chat", "code", "vision"],
+          "token_type": "input_cached_token",
+          "supported_reasoning_values": ["none", "low", "medium", "xhigh"],
+          "default_reasoning_value": "xhigh"
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 0
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "preview",
+      "badges": []
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/qwen3_8_27b_input_cached_batch/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "qwen3.8-27b",
+      "variant": "qwen3.8-27b - input cached token - batch - fr-par",
+      "description": "qwen3.8-27b - input cached token - batch - fr-par (0.00006€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 60000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": true,
+          "supported_apis": ["/v1/chat/completions"],
+          "consumption_mode": "batch",
+          "provider_name": "Qwen",
+          "tasks": ["chat", "code", "vision"],
+          "token_type": "input_cached_token",
+          "supported_reasoning_values": ["none", "low", "medium", "xhigh"],
+          "default_reasoning_value": "xhigh"
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 0
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "preview",
+      "badges": []
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/qwen3_8_27b_output/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "qwen3.8-27b",
+      "variant": "qwen3.8-27b - output token - realtime - fr-par",
+      "description": "qwen3.8-27b - output token - realtime - fr-par (0.0033€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 3300000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": true,
+          "supported_apis": ["/v1/chat/completions"],
+          "consumption_mode": "realtime",
+          "provider_name": "Qwen",
+          "tasks": ["chat", "code", "vision"],
+          "token_type": "output_token",
+          "supported_reasoning_values": ["none", "low", "medium", "xhigh"],
+          "default_reasoning_value": "xhigh"
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 0
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "preview",
+      "badges": []
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/qwen3_8_27b_output_batch/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "qwen3.8-27b",
+      "variant": "qwen3.8-27b - output token - batch - fr-par",
+      "description": "qwen3.8-27b - output token - batch - fr-par (0.00165€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 1650000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": true,
+          "supported_apis": ["/v1/chat/completions"],
+          "consumption_mode": "batch",
+          "provider_name": "Qwen",
+          "tasks": ["chat", "code", "vision"],
+          "token_type": "output_token",
+          "supported_reasoning_values": ["none", "low", "medium", "xhigh"],
+          "default_reasoning_value": "xhigh"
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 0
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "preview",
+      "badges": []
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/mistral_medium_3_5_128b_input/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "mistral-medium-3.5-128b",
+      "variant": "mistral-medium-3.5-128b - input token - realtime - fr-par",
+      "description": "mistral-medium-3.5-128b - input token - realtime - fr-par (0.0015€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 1500000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": true,
+          "supported_apis": ["/v1/chat/completions"],
+          "consumption_mode": "realtime",
+          "provider_name": "Mistral",
+          "tasks": ["chat", "code", "vision"],
+          "token_type": "input_token",
+          "supported_reasoning_values": ["none", "high"],
+          "default_reasoning_value": "high"
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 1.0093225e-6,
+        "m3_water_usage": 7.1596123e-10
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "preview",
+      "badges": []
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/mistral_medium_3_5_128b_input_batch/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "mistral-medium-3.5-128b",
+      "variant": "mistral-medium-3.5-128b - input token - batch - fr-par",
+      "description": "mistral-medium-3.5-128b - input token - batch - fr-par (0.00075€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 750000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": true,
+          "supported_apis": ["/v1/chat/completions"],
+          "consumption_mode": "batch",
+          "provider_name": "Mistral",
+          "tasks": ["chat", "code", "vision"],
+          "token_type": "input_token",
+          "supported_reasoning_values": ["none", "high"],
+          "default_reasoning_value": "high"
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 1.0059447e-6,
+        "m3_water_usage": 7.1352296e-10
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "preview",
+      "badges": []
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/mistral_medium_3_5_128b_output/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "mistral-medium-3.5-128b",
+      "variant": "mistral-medium-3.5-128b - output token - realtime - fr-par",
+      "description": "mistral-medium-3.5-128b - output token - realtime - fr-par (0.0075€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 7500000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": true,
+          "supported_apis": ["/v1/chat/completions"],
+          "consumption_mode": "realtime",
+          "provider_name": "Mistral",
+          "tasks": ["chat", "code", "vision"],
+          "token_type": "output_token",
+          "supported_reasoning_values": ["none", "high"],
+          "default_reasoning_value": "high"
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 1.1380196e-6,
+        "m3_water_usage": 9.63738e-10
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "preview",
+      "badges": []
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/mistral_medium_3_5_128b_output_batch/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "mistral-medium-3.5-128b",
+      "variant": "mistral-medium-3.5-128b - output token - batch - fr-par",
+      "description": "mistral-medium-3.5-128b - output token - batch - fr-par (0.00375€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 3750000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": true,
+          "supported_apis": ["/v1/chat/completions"],
+          "consumption_mode": "batch",
+          "provider_name": "Mistral",
+          "tasks": ["chat", "code", "vision"],
+          "token_type": "output_token",
+          "supported_reasoning_values": ["none", "high"],
+          "default_reasoning_value": "high"
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 1.104241e-6,
+        "m3_water_usage": 9.393553e-10
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "preview",
+      "badges": []
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/qwen3_embedding_8b_input/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "qwen3-embedding-8b",
+      "variant": "qwen3-embedding-8b - input token - realtime - fr-par",
+      "description": "qwen3-embedding-8b - input token - realtime - fr-par (0.0001€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 100000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": false,
+          "supported_apis": ["/v1/embeddings"],
+          "consumption_mode": "realtime",
+          "provider_name": "Qwen",
+          "tasks": ["embeddings"],
+          "token_type": "input_token",
+          "supported_reasoning_values": []
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 0
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "general_availability",
+      "badges": ["popular"]
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/qwen3_embedding_8b_input_batch/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "qwen3-embedding-8b",
+      "variant": "qwen3-embedding-8b - input token - batch - fr-par",
+      "description": "qwen3-embedding-8b - input token - batch - fr-par (0.00005€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 50000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": false,
+          "supported_apis": ["/v1/embeddings"],
+          "consumption_mode": "batch",
+          "provider_name": "Qwen",
+          "tasks": ["embeddings"],
+          "token_type": "input_token",
+          "supported_reasoning_values": []
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 0
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "general_availability",
+      "badges": ["popular"]
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/qwen3_6_35b_a3b_input/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "qwen3.6-35b-a3b",
+      "variant": "qwen3.6-35b-a3b - input token - realtime - fr-par",
+      "description": "qwen3.6-35b-a3b - input token - realtime - fr-par (0.00025€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 250000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": true,
+          "supported_apis": ["/v1/chat/completions"],
+          "consumption_mode": "realtime",
+          "provider_name": "Qwen",
+          "tasks": ["chat", "code", "vision"],
+          "token_type": "input_token",
+          "supported_reasoning_values": ["none", "medium"],
+          "default_reasoning_value": "medium"
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 9.976425e-7,
+        "m3_water_usage": 6.9300543e-10
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "general_availability",
+      "badges": []
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/qwen3_6_35b_a3b_input_batch/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "qwen3.6-35b-a3b",
+      "variant": "qwen3.6-35b-a3b - input token - batch - fr-par",
+      "description": "qwen3.6-35b-a3b - input token - batch - fr-par (0.000125€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 125000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": true,
+          "supported_apis": ["/v1/chat/completions"],
+          "consumption_mode": "batch",
+          "provider_name": "Qwen",
+          "tasks": ["chat", "code", "vision"],
+          "token_type": "input_token",
+          "supported_reasoning_values": ["none", "medium"],
+          "default_reasoning_value": "medium"
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 9.969528e-7,
+        "m3_water_usage": 6.9258044e-10
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "general_availability",
+      "badges": []
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/qwen3_6_35b_a3b_output/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "qwen3.6-35b-a3b",
+      "variant": "qwen3.6-35b-a3b - output token - realtime - fr-par",
+      "description": "qwen3.6-35b-a3b - output token - realtime - fr-par (0.0015€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 1500000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": true,
+          "supported_apis": ["/v1/chat/completions"],
+          "consumption_mode": "realtime",
+          "provider_name": "Qwen",
+          "tasks": ["chat", "code", "vision"],
+          "token_type": "output_token",
+          "supported_reasoning_values": ["none", "medium"],
+          "default_reasoning_value": "medium"
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 1.0212187e-6,
+        "m3_water_usage": 7.341804e-10
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "general_availability",
+      "badges": []
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/qwen3_6_35b_a3b_output_batch/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "qwen3.6-35b-a3b",
+      "variant": "qwen3.6-35b-a3b - output token - batch - fr-par",
+      "description": "qwen3.6-35b-a3b - output token - batch - fr-par (0.00075€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 750000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": true,
+          "supported_apis": ["/v1/chat/completions"],
+          "consumption_mode": "batch",
+          "provider_name": "Qwen",
+          "tasks": ["chat", "code", "vision"],
+          "token_type": "output_token",
+          "supported_reasoning_values": ["none", "medium"],
+          "default_reasoning_value": "medium"
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 1.0143231e-6,
+        "m3_water_usage": 7.299305e-10
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "general_availability",
+      "badges": []
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/mistral_small_3_2_24b_instruct_2506_input/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "mistral-small-3.2-24b-instruct-2506",
+      "variant": "mistral-small-3.2-24b-instruct-2506 - input token - realtime - fr-par",
+      "description": "mistral-small-3.2-24b-instruct-2506 - input token - realtime - fr-par (0.00015€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 150000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": false,
+          "supported_apis": ["/v1/chat/completions"],
+          "consumption_mode": "realtime",
+          "provider_name": "Mistral",
+          "tasks": ["chat", "vision"],
+          "token_type": "input_token",
+          "supported_reasoning_values": []
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 9.984769e-7,
+        "m3_water_usage": 6.94463e-10
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "general_availability",
+      "badges": ["popular"]
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/mistral_small_3_2_24b_instruct_2506_input_batch/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "mistral-small-3.2-24b-instruct-2506",
+      "variant": "mistral-small-3.2-24b-instruct-2506 - input token - batch - fr-par",
+      "description": "mistral-small-3.2-24b-instruct-2506 - input token - batch - fr-par (0.000075€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 75000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": false,
+          "supported_apis": ["/v1/chat/completions"],
+          "consumption_mode": "batch",
+          "provider_name": "Mistral",
+          "tasks": ["chat", "vision"],
+          "token_type": "input_token",
+          "supported_reasoning_values": []
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 9.975677e-7,
+        "m3_water_usage": 6.9390255e-10
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "general_availability",
+      "badges": ["popular"]
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/mistral_small_3_2_24b_instruct_2506_output/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "mistral-small-3.2-24b-instruct-2506",
+      "variant": "mistral-small-3.2-24b-instruct-2506 - output token - realtime - fr-par",
+      "description": "mistral-small-3.2-24b-instruct-2506 - output token - realtime - fr-par (0.00035€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 350000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": false,
+          "supported_apis": ["/v1/chat/completions"],
+          "consumption_mode": "realtime",
+          "provider_name": "Mistral",
+          "tasks": ["chat", "vision"],
+          "token_type": "output_token",
+          "supported_reasoning_values": []
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 1.0295644e-6,
+        "m3_water_usage": 7.4875556e-10
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "general_availability",
+      "badges": ["popular"]
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/mistral_small_3_2_24b_instruct_2506_output_batch/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "mistral-small-3.2-24b-instruct-2506",
+      "variant": "mistral-small-3.2-24b-instruct-2506 - output token - batch - fr-par",
+      "description": "mistral-small-3.2-24b-instruct-2506 - output token - batch - fr-par (0.000175€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 175000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": false,
+          "supported_apis": ["/v1/chat/completions"],
+          "consumption_mode": "batch",
+          "provider_name": "Mistral",
+          "tasks": ["chat", "vision"],
+          "token_type": "output_token",
+          "supported_reasoning_values": []
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 1.0204718e-6,
+        "m3_water_usage": 7.4315176e-10
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "general_availability",
+      "badges": ["popular"]
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/gpt_oss_120b_input/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "gpt-oss-120b",
+      "variant": "gpt-oss-120b - input token - realtime - fr-par",
+      "description": "gpt-oss-120b - input token - realtime - fr-par (0.00015€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 150000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": true,
+          "supported_apis": ["/v1/chat/completions", "/v1/responses"],
+          "consumption_mode": "realtime",
+          "provider_name": "OpenAI",
+          "tasks": ["chat"],
+          "token_type": "input_token",
+          "supported_reasoning_values": ["low", "medium", "high"],
+          "default_reasoning_value": "medium"
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 9.985392e-7,
+        "m3_water_usage": 6.945717e-10
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "general_availability",
+      "badges": ["popular"]
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/gpt_oss_120b_input_batch/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "gpt-oss-120b",
+      "variant": "gpt-oss-120b - input token - batch - fr-par",
+      "description": "gpt-oss-120b - input token - batch - fr-par (0.000075€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 75000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": true,
+          "supported_apis": ["/v1/chat/completions", "/v1/responses"],
+          "consumption_mode": "batch",
+          "provider_name": "OpenAI",
+          "tasks": ["chat"],
+          "token_type": "input_token",
+          "supported_reasoning_values": ["low", "medium", "high"],
+          "default_reasoning_value": "medium"
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 9.976136e-7,
+        "m3_water_usage": 6.940012e-10
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "general_availability",
+      "badges": ["popular"]
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/gpt_oss_120b_output/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "gpt-oss-120b",
+      "variant": "gpt-oss-120b - output token - realtime - fr-par",
+      "description": "gpt-oss-120b - output token - realtime - fr-par (0.0006€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 600000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": true,
+          "supported_apis": ["/v1/chat/completions", "/v1/responses"],
+          "consumption_mode": "realtime",
+          "provider_name": "OpenAI",
+          "tasks": ["chat"],
+          "token_type": "output_token",
+          "supported_reasoning_values": ["low", "medium", "high"],
+          "default_reasoning_value": "medium"
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 1.0301867e-6,
+        "m3_water_usage": 7.498425e-10
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "general_availability",
+      "badges": ["popular"]
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/gpt_oss_120b_output_batch/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "gpt-oss-120b",
+      "variant": "gpt-oss-120b - output token - batch - fr-par",
+      "description": "gpt-oss-120b - output token - batch - fr-par (0.0003€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 300000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": true,
+          "supported_apis": ["/v1/chat/completions", "/v1/responses"],
+          "consumption_mode": "batch",
+          "provider_name": "OpenAI",
+          "tasks": ["chat"],
+          "token_type": "output_token",
+          "supported_reasoning_values": ["low", "medium", "high"],
+          "default_reasoning_value": "medium"
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 1.0209303e-6,
+        "m3_water_usage": 7.4413775e-10
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "general_availability",
+      "badges": ["popular"]
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/glm_5_2_input/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "glm-5.2",
+      "variant": "glm-5.2 - input token - realtime - fr-par",
+      "description": "glm-5.2 - input token - realtime - fr-par (0.0018€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 1800000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": true,
+          "supported_apis": ["/v1/chat/completions"],
+          "consumption_mode": "realtime",
+          "provider_name": "Zai",
+          "tasks": ["chat", "code"],
+          "token_type": "input_token",
+          "supported_reasoning_values": ["none", "high", "max"],
+          "default_reasoning_value": "max"
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 0
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "end_of_life",
+      "badges": []
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/glm_5_2_input_batch/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "glm-5.2",
+      "variant": "glm-5.2 - input token - batch - fr-par",
+      "description": "glm-5.2 - input token - batch - fr-par (0.0009€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 900000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": true,
+          "supported_apis": ["/v1/chat/completions"],
+          "consumption_mode": "batch",
+          "provider_name": "Zai",
+          "tasks": ["chat", "code"],
+          "token_type": "input_token",
+          "supported_reasoning_values": ["none", "high", "max"],
+          "default_reasoning_value": "max"
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 0
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "end_of_life",
+      "badges": []
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/glm_5_2_output/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "glm-5.2",
+      "variant": "glm-5.2 - output token - realtime - fr-par",
+      "description": "glm-5.2 - output token - realtime - fr-par (0.0055€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 5500000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": true,
+          "supported_apis": ["/v1/chat/completions"],
+          "consumption_mode": "realtime",
+          "provider_name": "Zai",
+          "tasks": ["chat", "code"],
+          "token_type": "output_token",
+          "supported_reasoning_values": ["none", "high", "max"],
+          "default_reasoning_value": "max"
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 0
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "end_of_life",
+      "badges": []
+    },
+    {
+      "sku": "/ai/generative_apis/consumption/glm_5_2_output_batch/fr-par",
+      "service_category": "AI",
+      "product_category": "Generative APIs",
+      "product": "glm-5.2",
+      "variant": "glm-5.2 - output token - batch - fr-par",
+      "description": "glm-5.2 - output token - batch - fr-par (0.0027€ per 1000 token)",
+      "locality": {
+        "region": "fr-par"
+      },
+      "price": {
+        "retail_price": {
+          "currency_code": "EUR",
+          "units": 0,
+          "nanos": 2700000
+        }
+      },
+      "properties": {
+        "generative_apis": {
+          "reasoning": true,
+          "supported_apis": ["/v1/chat/completions"],
+          "consumption_mode": "batch",
+          "provider_name": "Zai",
+          "tasks": ["chat", "code"],
+          "token_type": "output_token",
+          "supported_reasoning_values": ["none", "high", "max"],
+          "default_reasoning_value": "max"
+        }
+      },
+      "environmental_impact_estimation": {
+        "kg_co2_equivalent": 0
+      },
+      "unit_of_measure": {
+        "unit": "token",
+        "size": 1000
+      },
+      "status": "end_of_life",
+      "badges": []
+    }
+  ],
+  "total_count": 38
+}
